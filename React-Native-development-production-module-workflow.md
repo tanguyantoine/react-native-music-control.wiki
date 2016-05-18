@@ -22,7 +22,7 @@ Go to this created folder then version it
 #### iOS
 --------
 
-1. Remove previous reference of this [5 Removing module reference](#)
+1. Remove previous reference of this [5 Removing module reference](#5-removing-module-reference)
 2. Open your XCode project
 3. Add `MusicControl.xcodeproj` (`node_modules/react-native/Library/MusicControl`) under Library folder of your RN app project
 4. Add `libMusicControl.a`, into app settings : `Build Phases` > `Link Binary With Libraries` click `+` then search and add libMusicControl. (If you forget this step your component will not be loaded into NativeModules of React Native)
@@ -66,7 +66,7 @@ Same as development workflow but you should use the `MusicControl.xcodeproj` loc
 #### Android
 --------
 
-Same as development workflow but change you `settings.gradle` to this (
+Same as development workflow but change you `settings.gradle` to this
 
 **settings.gradle** (use node module package folder)
 
@@ -85,3 +85,6 @@ project(':react-native-music-control').projectDir = new File(rootProject.project
 
 #### Android
 --------
+
+Remove added lines in `app/build.gradle`, `MainActivity.java` and `settings.gradle` files
+
